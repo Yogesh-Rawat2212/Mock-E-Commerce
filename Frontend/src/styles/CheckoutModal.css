@@ -1,0 +1,80 @@
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 999;
+}
+
+.receipt-modal {
+  background: #fff;
+  padding: 2rem 2.5rem;
+  border-radius: 12px;
+  text-align: left;
+  width: 420px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+  animation: fadeIn 0.3s ease;
+  font-family: "Segoe UI", sans-serif;
+}
+
+.receipt-modal h2 {
+  text-align: center;
+  font-size: 1.6rem;
+  margin-bottom: 1rem;
+  color: #16a34a;
+  font-weight: 700;
+}
+
+.receipt-details {
+  background: #f9fafb;
+  padding: 1rem 1.5rem;
+  border-radius: 8px;
+  margin-bottom: 1rem;
+  line-height: 1.6;
+  font-size: 1rem;
+}
+
+.receipt-details p {
+  margin: 0.3rem 0;
+}
+
+.success-msg {
+  background: #e8fce9;
+  border: 1px solid #22c55e;
+  color: #166534;
+  padding: 0.8rem 1rem;
+  border-radius: 8px;
+  text-align: center;
+  margin-bottom: 1.2rem;
+  font-size: 1rem;
+}
+
+.close-btn {
+  display: block;
+  width: 100%;
+  padding: 0.8rem;
+  background: #2563eb;
+  color: white;
+  font-size: 1rem;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.close-btn:hover {
+  background: #1d4ed8;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
